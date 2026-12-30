@@ -1,0 +1,4 @@
+{
+  "watch": ["index.js", "mode.js", "use.js", "hash.js", "fsTest.js", "os", "modules"],
+  "ignore": ["users", "tmp_fs", "node_modules", "*.txt", "*.rtf"]
+}

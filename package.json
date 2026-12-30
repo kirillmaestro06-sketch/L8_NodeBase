@@ -1,0 +1,21 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --exec \"node index.js .env.development\"",
+    "build": "node mode.js .env.production",
+    "deploy": "node mode.js .env.domain",
+    "os": "node os/index.js",
+    "fs": "node fsTest.js",
+    "bcrypt": "node hash.js",
+    "use": "node use.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  }
+}
